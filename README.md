@@ -4,8 +4,8 @@ ASP.NET Core 기반 백엔드 시스템을 단독으로 설계하고 구현한 �
 실제 회사 소스코드는 포함하지 않았으며, 개발 범위, 시스템 구조, 기술적 의사결정, 문제 해결 사례를 중심으로 작성했습니다.
 
 ---
-<img width="1487" height="930" alt="image" src="https://github.com/user-attachments/assets/12b59699-ce32-4df2-a383-14b2ff8b61e3" />
-<img width="1804" height="914" alt="image" src="https://github.com/user-attachments/assets/a0caf21c-122e-403b-bc52-3b5cda820a8a" />
+<img width="700" height="450" alt="image" src="https://github.com/user-attachments/assets/12b59699-ce32-4df2-a383-14b2ff8b61e3" />
+<img width="700" height="454" alt="image" src="https://github.com/user-attachments/assets/a0caf21c-122e-403b-bc52-3b5cda820a8a" />
 
 ## 프로젝트 개요
 
